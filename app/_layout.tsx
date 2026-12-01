@@ -11,9 +11,13 @@ import cache from '@/config/cache';
 import routes from '@/config/routes';
 import settings from '@/config/settings';
 import styles from '@/config/styles';
+import useLinking from "@boneframework/native-components/hooks/useLinking";
 
 function RootLayout() {
     const navTheme = useNavigationTheme();
+    const url = useLinking();
+
+    console.log(url);
 
     return (
         <GestureHandlerRootView>
