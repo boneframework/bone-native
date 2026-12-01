@@ -7,6 +7,7 @@
 *.orig.*
 *.p8
 *.p12
+*.ipa 
 
 android
 dist/
@@ -15,3 +16,4 @@ ios
 node_modules/
 npm-debug.*
 web-build/
+package-lock.json
