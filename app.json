@@ -40,7 +40,7 @@
           "data": [
             {
               "scheme": "https",
-              "host": "boneframework.docker"
+              "host": "bone-native.localhost"
             }
           ],
           "category": [
