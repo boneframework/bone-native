@@ -19,7 +19,7 @@
     },
     "ios": {
       "associatedDomains": [
-        'applinks:boneframework.docker',
+        'applinks:bone-native.localhost?mode=developer',
         'applinks:boneframework.mcleandigital.co.uk',
       ],
       "supportsTablet": true,
